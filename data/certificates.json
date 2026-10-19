@@ -25,6 +25,11 @@
           "title": "Pandas | Kaggle",
           "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1779885089/Pandas-kaggle_vcumve.png",
           "verification-link": "https://www.kaggle.com/learn/certification/tejprakashcarpenter/pandas"
+        },
+        {
+          "title": "Data Analytics Essentials | Cisco",
+          "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1792399073/Certificate_-_Data_Analytics_Essentials_wptwzy.png",
+          "verification-link": "https://www.credly.com/badges/0daa2522-aa80-423c-838a-44d4ace6578e"
         }
       ]
     },
@@ -33,7 +38,7 @@
         {
           "title": "Python Basics | Coursera University of Michigan",
           "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1779885089/Python_Basics-Coursera-University_of_Michigan_hxhjcw.png",
-          "verification-link": "https://www.coursera.org/account/accomplishments/verify/ZX1N3H4CS1VM"
+          "verification-link": "https://www.coursera.org/account/accomplishments/verify/UIWUFMAUTVSX"
         },
         {
           "title": "Python (Basics) | Hackerrank",
@@ -76,6 +81,20 @@
           "title": "Project Management | Coursera Google",
           "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1779885089/project_management-Coursera-Google_hwxtna.png",
           "verification-link": "https://www.coursera.org/account/accomplishments/verify/AB9IDYEXYW5O"
+        }
+      ]
+    },
+    "Workshops and Participations": {
+      "certificates": [
+        {
+          "title": "Application of AI/ML Model for Specific Crop Acreage Mapping | IIRS outreach programme",
+          "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1792400112/certificate_Application_of_AI_ML_Model_for_Specific_Crop_Acreage_Mapping_IIRS_outreach_programme_hvqgg4.png",
+          "verification-link": "https://certificate.iirs.gov.in"
+        },
+        {
+          "title": "Space Exploration Technology: an Overview | IIRS outreach programme",
+          "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1792400324/certificate_Space_Exploration_Technology_an_Overview_IIRS_outreach_programme_pql1z9.png",
+          "verification-link": "https://certificate.iirs.gov.in"
         }
       ]
     }
