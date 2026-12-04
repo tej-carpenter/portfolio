@@ -4,9 +4,7 @@
 
 > I'm a Computer Applications student, Tej Prakash Carpenter. I'm passionate about AI, software development, and solving real-world problems with code. Currently, I'm diving deeper into GenAI, deep learning, and full-stack web development. I'm always excited to learn and grow through projects and collaboration.
 
-![Profile photo](https://github.com/tej-carpenter.png)
-
----
+<!-- ![Profile photo](https://github.com/tej-carpenter.png) -->
 
 ## Skills
 
@@ -47,7 +45,7 @@
 - [Kaggle](https://www.kaggle.com/tejprakashcarpenter)
 - [HackerRank](https://www.hackerrank.com/profile/tejprakashcarpe1)
 
-**Resume:** [docs/resume.pdf](docs/resume.pdf)
+**Resume:** [docs/TejPrakashCarpenter_SDE_resume.pdf](docs/TejPrakashCarpenter_SDE_resume.pdf)
 
 
 

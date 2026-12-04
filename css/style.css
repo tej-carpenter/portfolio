@@ -222,6 +222,64 @@ a {
     margin-top: 24px;
 }
 
+/* Skills Section */
+#skills {
+    width: 100%;
+}
+
+/* Category headings */
+/* #skills h3,  */
+.about-heading {
+    margin: 18px 0 10px;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #117374;
+}
+#skills h3{
+    margin: 18px 0 10px;
+    font-size: 1em;
+}
+
+/* Skill boxes container */
+#skills .skill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+/* Individual skill boxes */
+#skills .skill {
+    list-style: none;
+    padding: 8px 16px;
+    background: #1172746e;
+    border: 1px solid #117374;
+    border-radius: 8px;
+    color: #043132;
+    font-size: 0.85em;
+    font-weight: 500;
+    width: fit-content;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+/* Hover effect */
+#skills .skill:hover {
+    background: #117374;
+    color: white;
+    box-shadow: 0 0 12px #117374;
+}
+
+tr:hover{
+    background: #1172746e;
+    border-radius: 8px;
+    color: white;
+    box-shadow: 0 0 12px #117374;
+    transition: all 0.5s ease;
+}
+
 .contact-container {
     align-items: flex-start;
     gap: 20px;
@@ -535,6 +593,15 @@ select {
     .main {
         margin-top: 12px;
     }
+
+    #skills .skill-container {
+        gap: 8px;
+    }
+
+    #skills .skill {
+        padding: 7px 12px;
+        font-size: 0.8em;
+    }
 }
 
 .upper-certificate-card {
@@ -569,9 +636,9 @@ select {
     /* transition: 0.3s; */
 }
 
-.contact-information li:hover {
+/* .contact-information li:hover {
     border-left: 10px solid #117374;
-}
+} */
 
 
 .cursor {

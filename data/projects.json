@@ -25,6 +25,14 @@
             "githubUrl": "https://github.com/tej-carpenter/sidekick"
         },
         {
+            "title": "National Cyber Crime Analytics Platform for Trend Analysis and Risk Assessment",
+            "description": "A centralized, cyber threat intelligence platform",
+            "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1796365115/NCRI_egdr9j.png",
+            "technologies": ["React","Recharts","FastAPI","Python", "Next.js"],
+            "projectUrl": "https://ncri.vercel.app",
+            "githubUrl": "https://github.com/tej-carpenter/ncri"
+        },
+        {
             "title": "AgroTech Dashboard - Agricultural Drone Management Platform",
             "description": "A game focused on environmental awareness",
             "image": "https://res.cloudinary.com/dcggnrkuy/image/upload/v1779863293/project_generic_image_zptdja.svg",
